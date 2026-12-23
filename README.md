@@ -28,14 +28,56 @@ I'm a **Software Engineer** with three years of production experience at **PwC A
 
 ## 🏆 Featured Projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[Resume Matcher](https://resume-matcher.graydune-a427ccde.eastus.azurecontainerapps.io)** · [code](https://github.com/soumyanilain/resume-job-matcher-spark) | Ranks 111,199 LinkedIn postings against an uploaded resume and predicts category, level and salary. Team of 4. | PySpark, MLlib, Structured Streaming, Streamlit, Docker, Azure |
-| **[Sourcebook](https://notebooklm-clone-wbot2pofva-uc.a.run.app)** · [code](https://github.com/soumyanilain/notebooklm-clone) | NotebookLM-style RAG app: answers cited to the page or slide, plus reports, quizzes and flashcards. | Python, ChromaDB, Groq, Gradio, Cloud Run, GitHub Actions |
-| **[MotionLCM](https://huggingface.co/spaces/soumyanilain/MotionLCM)** · [code](https://github.com/soumyanilain/MotionLCM) | Real-time text-to-motion generation, based on an ECCV 2024 paper. Team of 3. | PyTorch, Gradio, Hugging Face Spaces |
-| **[MatchTARA](https://matchtara.netlify.app/)** · [code](https://github.com/soumyanilain/MatchTARA) | TA/RA hiring platform for university departments. | React, Node.js, Express, PostgreSQL, Prisma |
-| **[Netflix Viewing Behavior](https://observable-prep-work.observablehq.cloud/netflix-viewing-behavior-analysis)** · [code](https://github.com/soumyanilain/netflix-viewing-behavior-analysis) | Interactive dashboard over about 50,000 records. | Observable Framework, D3.js |
-| **[Portfolio Website](https://soumyanilain-portfolio.netlify.app/)** · [code](https://github.com/soumyanilain/soumyanilain-portfolio) | My portfolio, with an AI chat, dark mode and five color themes. | HTML, CSS, JavaScript, Netlify Functions, Groq |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://resume-matcher.graydune-a427ccde.eastus.azurecontainerapps.io"><img src="https://raw.githubusercontent.com/soumyanilain/soumyanilain-portfolio/main/assets/projects/resume-matcher.webp" alt="Resume Matcher screenshot" width="100%" /></a>
+      <h3>Resume Matcher</h3>
+      <p>Ranks <b>111,199 LinkedIn postings</b> against an uploaded resume and predicts category, level and salary. Team of 4.</p>
+      <p><code>PySpark</code> <code>MLlib</code> <code>Streaming</code> <code>Azure</code></p>
+      <p><a href="https://resume-matcher.graydune-a427ccde.eastus.azurecontainerapps.io"><b>🚀 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/soumyanilain/resume-job-matcher-spark"><b>💻 Code</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://notebooklm-clone-wbot2pofva-uc.a.run.app"><img src="https://raw.githubusercontent.com/soumyanilain/soumyanilain-portfolio/main/assets/projects/sourcebook.webp" alt="Sourcebook screenshot" width="100%" /></a>
+      <h3>Sourcebook</h3>
+      <p>NotebookLM-style RAG app with <b>answers cited to the page or slide</b>, plus reports, quizzes and flashcards.</p>
+      <p><code>Python</code> <code>ChromaDB</code> <code>Groq</code> <code>Cloud Run</code></p>
+      <p><a href="https://notebooklm-clone-wbot2pofva-uc.a.run.app"><b>🚀 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/soumyanilain/notebooklm-clone"><b>💻 Code</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://huggingface.co/spaces/soumyanilain/MotionLCM"><img src="https://raw.githubusercontent.com/soumyanilain/soumyanilain-portfolio/main/assets/projects/motionlcm.webp" alt="MotionLCM screenshot" width="100%" /></a>
+      <h3>MotionLCM</h3>
+      <p>Real-time text-to-motion generation in <b>about 30 ms</b>, based on an ECCV 2024 paper. Team of 3.</p>
+      <p><code>PyTorch</code> <code>Gradio</code> <code>HF Spaces</code></p>
+      <p><a href="https://huggingface.co/spaces/soumyanilain/MotionLCM"><b>🚀 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/soumyanilain/MotionLCM"><b>💻 Code</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://matchtara.netlify.app/"><img src="https://raw.githubusercontent.com/soumyanilain/soumyanilain-portfolio/main/assets/projects/matchtara.webp" alt="MatchTARA screenshot" width="100%" /></a>
+      <h3>MatchTARA</h3>
+      <p>TA/RA hiring platform for university departments: <b>faculty post, students apply</b>.</p>
+      <p><code>React</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Prisma</code></p>
+      <p><a href="https://matchtara.netlify.app/"><b>🚀 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/soumyanilain/MatchTARA"><b>💻 Code</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://observable-prep-work.observablehq.cloud/netflix-viewing-behavior-analysis"><img src="https://raw.githubusercontent.com/soumyanilain/soumyanilain-portfolio/main/assets/projects/netflix.webp" alt="Netflix Viewing Behavior screenshot" width="100%" /></a>
+      <h3>Netflix Viewing Behavior</h3>
+      <p>Interactive dashboard over <b>about 50,000 records</b>: genres, watch time and viewing patterns.</p>
+      <p><code>Observable</code> <code>D3.js</code></p>
+      <p><a href="https://observable-prep-work.observablehq.cloud/netflix-viewing-behavior-analysis"><b>🚀 Dashboard</b></a> &nbsp;·&nbsp; <a href="https://github.com/soumyanilain/netflix-viewing-behavior-analysis"><b>💻 Code</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://public.tableau.com/app/profile/soumyanil.ain/vizzes"><img src="https://raw.githubusercontent.com/soumyanilain/soumyanilain-portfolio/main/assets/projects/tableau.webp" alt="Tableau Portfolio screenshot" width="100%" /></a>
+      <h3>Tableau Portfolio</h3>
+      <p><b>Five public workbooks</b> covering business dashboards, KPI reporting and exploratory studies.</p>
+      <p><code>Tableau</code> <code>Dashboards</code></p>
+      <p><a href="https://public.tableau.com/app/profile/soumyanil.ain/vizzes"><b>🚀 Tableau Public</b></a></p>
+    </td>
+  </tr>
+</table>
 
 <sub>Some demos sleep when idle, so the first load can take up to a minute.</sub>
 
