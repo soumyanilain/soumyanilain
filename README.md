@@ -1,7 +1,7 @@
 <!-- Animated typing greeting -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=1B5E3F&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Soumyanil+%F0%9F%91%8B;Software+Engineer+%26+MS+CS+Student;Full-Stack+%2B+Spring+Boot+%2B+React;Generative+AI%2C+RAG+%26+Apache+Spark" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=1B5E3F&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Soumyanil+%F0%9F%91%8B;Software+Engineer+%26+MS+CS+Student;Full-Stack+%2B+Spring+Boot+%2B+React;Generative+AI%2C+RAG+%26+Apache+Spark;Embedded+Systems+in+C+%26+C%2B%2B" alt="Typing SVG" />
   </a>
 </p>
 
@@ -18,11 +18,26 @@ I'm a **Software Engineer** with three years of production experience at **PwC A
 - 🔧 **Full-stack development:** Java/Spring Boot back ends and React front ends. Three years shipping enterprise features for large client engagements.
 - 🤖 **Generative AI & RAG:** RAG apps with hybrid search, reranking, cited answers and proper evaluation, like [Sourcebook](https://notebooklm-clone-wbot2pofva-uc.a.run.app).
 - ⚡ **Data & ML:** Apache Spark pipelines and models over 111K job postings in [Resume Matcher](https://resume-matcher.graydune-a427ccde.eastus.azurecontainerapps.io), and real-time text-to-motion in [MotionLCM](https://huggingface.co/spaces/soumyanilain/MotionLCM).
+- 🔌 **Embedded systems:** a real-time kernel for ARM Cortex-M3 in C and assembly ([Ember RTOS](https://soumyanilain.github.io/ember-rtos/)), and a C++17 [simulator](https://soumyanilain.github.io/cortex-m3-sim/) that runs real ARM firmware in the browser.
 - ☁️ **Cloud & DevOps:** apps deployed on Azure Container Apps and Google Cloud Run, with Docker and GitHub Actions CI/CD.
 - 👨‍🏫 **Teaching:** Graduate Teaching Assistant for ITIS 3300: Software Requirements, Analysis & Testing.
-- 🎯 **Currently seeking:** 2027 New Grad & Spring 2027 Co-op roles in software, data, cloud, or analytics. Open to relocation across the US.
+- 🎯 **Currently seeking:** 2027 New Grad & Spring 2027 Co-op roles in software, embedded systems, data, cloud, or analytics. Open to relocation across the US.
 
-💬 **Want to know more? Ask the AI on [my portfolio](https://soumyanilain-portfolio.netlify.app/).** It answers questions about my experience and projects.
+---
+
+## 🧭 Hiring? Start Here
+
+- ✅ **Check my fit for your role:** open [my portfolio](https://soumyanilain-portfolio.netlify.app/#contact), click "Check my fit for your role" and paste a job description. The AI lists what matches, what's missing and which projects to open.
+- 💬 **Ask the AI anything:** it answers questions about my experience, projects and skills.
+- 🎯 **See the work that fits your team first:** each link opens my portfolio with the most relevant projects at the top.
+
+<p align="center">
+  <a href="https://soumyanilain-portfolio.netlify.app/?role=fullstack"><img src="https://img.shields.io/badge/Full--Stack-1B5E3F?style=for-the-badge" alt="Full-stack view" /></a>
+  <a href="https://soumyanilain-portfolio.netlify.app/?role=embedded"><img src="https://img.shields.io/badge/Embedded-1B5E3F?style=for-the-badge" alt="Embedded view" /></a>
+  <a href="https://soumyanilain-portfolio.netlify.app/?role=ai"><img src="https://img.shields.io/badge/AI_%26_ML-1B5E3F?style=for-the-badge" alt="AI and ML view" /></a>
+  <a href="https://soumyanilain-portfolio.netlify.app/?role=data"><img src="https://img.shields.io/badge/Data-1B5E3F?style=for-the-badge" alt="Data view" /></a>
+  <a href="https://soumyanilain-portfolio.netlify.app/?role=cloud"><img src="https://img.shields.io/badge/Cloud_%26_DevOps-1B5E3F?style=for-the-badge" alt="Cloud and DevOps view" /></a>
+</p>
 
 ---
 
@@ -43,6 +58,22 @@ I'm a **Software Engineer** with three years of production experience at **PwC A
       <p>NotebookLM-style RAG app with <b>answers cited to the page or slide</b>, plus reports, quizzes and flashcards.</p>
       <p><code>Python</code> <code>ChromaDB</code> <code>Groq</code> <code>Cloud Run</code></p>
       <p><a href="https://notebooklm-clone-wbot2pofva-uc.a.run.app"><b>🚀 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/soumyanilain/notebooklm-clone"><b>💻 Code</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://soumyanilain.github.io/ember-rtos/"><img src="https://raw.githubusercontent.com/soumyanilain/soumyanilain-portfolio/main/assets/projects/ember-rtos.webp" alt="Ember RTOS screenshot" width="100%" /></a>
+      <h3>Ember RTOS</h3>
+      <p>Preemptive real-time kernel for ARM Cortex-M3. The demo recreates the <b>Mars Pathfinder bug</b> and lets you switch the fix on and off.</p>
+      <p><code>C</code> <code>ARM Assembly</code> <code>RTOS</code> <code>QEMU</code></p>
+      <p><a href="https://soumyanilain.github.io/ember-rtos/"><b>🚀 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/soumyanilain/ember-rtos"><b>💻 Code</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://soumyanilain.github.io/cortex-m3-sim/"><img src="https://raw.githubusercontent.com/soumyanilain/soumyanilain-portfolio/main/assets/projects/cortex-m3-sim.webp" alt="Cortex-M3 Simulator screenshot" width="100%" /></a>
+      <h3>Cortex-M3 Simulator</h3>
+      <p>Runs real ARM firmware in the browser with a debugger. <b>1M random instruction tests</b> identical to QEMU.</p>
+      <p><code>C++17</code> <code>WebAssembly</code> <code>GDB</code></p>
+      <p><a href="https://soumyanilain.github.io/cortex-m3-sim/"><b>🚀 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/soumyanilain/cortex-m3-sim"><b>💻 Code</b></a></p>
     </td>
   </tr>
   <tr>
@@ -86,7 +117,7 @@ I'm a **Software Engineer** with three years of production experience at **PwC A
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,js,ts,react,angular,nodejs,spring,aws,azure,gcp,docker,kubernetes,postgres,mongodb,git,githubactions&theme=light" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,c,cpp,react,angular,nodejs,spring,aws,azure,gcp,docker,kubernetes,postgres,mongodb,git,githubactions&theme=light" alt="Tech Stack" />
 </p>
 
 <p align="left">
@@ -104,12 +135,13 @@ I'm a **Software Engineer** with three years of production experience at **PwC A
 </p>
 
 ```
-Languages:       Java, JavaScript/TypeScript, Python, SQL
+Languages:       Java, JavaScript/TypeScript, Python, C, C++, SQL
 Frameworks:      Spring Boot, React, Angular, Node.js/Express, FastAPI, Streamlit, Gradio
 GenAI & RAG:     RAG, GraphRAG, LangChain, ChromaDB, embeddings, hybrid search, reranking, Groq, OpenAI API, RAG evaluation
 ML:              PyTorch, scikit-learn, Spark MLlib, Hugging Face, NLP
 Cloud & DevOps:  AWS, Azure, Google Cloud, Docker, Kubernetes, GitHub Actions
 Data & Viz:      PostgreSQL, MongoDB, Apache Spark, Kafka, WebSockets, D3.js, Tableau, Observable, Plotly
+Embedded:        ARM Cortex-M3, ARM assembly, RTOS design, interrupts, MPU, UART drivers, GDB, QEMU, WebAssembly
 ```
 
 ---
