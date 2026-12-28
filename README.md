@@ -21,7 +21,7 @@ I'm a **Software Engineer** with three years of production experience at **PwC A
 - 🔌 **Embedded systems:** a real-time kernel for ARM Cortex-M3 in C and assembly ([Ember RTOS](https://soumyanilain.github.io/ember-rtos/)), and a C++17 [simulator](https://soumyanilain.github.io/cortex-m3-sim/) that runs real ARM firmware in the browser.
 - ☁️ **Cloud & DevOps:** apps deployed on Azure Container Apps and Google Cloud Run, with Docker and GitHub Actions CI/CD.
 - 👨‍🏫 **Teaching:** Graduate Teaching Assistant for ITIS 3300: Software Requirements, Analysis & Testing.
-- 🎯 **Currently seeking:** 2027 New Grad & Spring 2027 Co-op roles in software, embedded systems, data, cloud, or analytics. Open to relocation across the US.
+- 🎯 **Currently seeking:** 2027 New Grad roles in software, embedded systems, data, cloud, or analytics. Open to relocation across the US.
 
 ---
 
